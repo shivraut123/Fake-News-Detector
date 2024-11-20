@@ -1,0 +1,15 @@
+# Ignore the virtual environment
+.venv/
+__pycache__/
+
+# Ignore the heavy model files (Too big for GitHub)
+bert_fake_news_model/
+*.bin
+*.pkl
+
+# Ignore the heavy datasets (Optional, but recommended)
+Fake.csv
+True.csv
+
+# Ignore Mac system files
+.DS_Store
